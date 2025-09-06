@@ -1,0 +1,27 @@
+# Agent OS Configuration
+
+# Refer to the official Agent OS documentation at:
+# https://buildermethods.com/agent-os
+
+agent_os_version: 1.4.1
+
+agents:
+  claude_code:
+    enabled: true
+  cursor:
+    enabled: true
+
+project_types:
+  default:
+    instructions: ~/.agent-os/instructions
+    standards: ~/.agent-os/standards
+
+  quarkus:
+    instructions: ~/.agent-os/project_types/quarkus/instructions
+    standards: ~/.agent-os/project_types/quarkus/standards
+
+  python-uv:
+    instructions: ~/.agent-os/project_types/python-uv/instructions
+    standards: ~/.agent-os/project_types/python-uv/standards
+
+default_project_type: default
