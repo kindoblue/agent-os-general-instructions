@@ -24,4 +24,8 @@ project_types:
     instructions: ~/.agent-os/project_types/python-uv/instructions
     standards: ~/.agent-os/project_types/python-uv/standards
 
+  jakarta-eap:
+    instructions: ~/.agent-os/project_types/jakarta-eap/instructions
+    standards: ~/.agent-os/project_types/jakarta-eap/standards
+
 default_project_type: default
